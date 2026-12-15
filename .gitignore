@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+
+# Generated exports
+exports/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Operating system files
+.DS_Store
+Thumbs.db

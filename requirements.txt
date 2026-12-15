@@ -1,0 +1,5 @@
+Pyside6
+opencv-python
+numpy
+
+install - pip install -r requirements.txt
